@@ -320,7 +320,7 @@ button {
 
 .project-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(1200px, 250px) 1fr);
     gap: 20px;
     padding: 20px;
     width: 85%;
