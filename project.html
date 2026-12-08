@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zed Corp./Projects</title>
+    <link rel="shortcut icon" href="My Logo 2.jpg" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!--header begins here-->
+    <header>
+        <nav class="logo"><img src="My Logo 2.jpg" alt="MY PORTFOLIO" class="img-2"></nav>
+        <nav class="navlinks" id="navLinks">
+            <ul>
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+                <li>
+                    <a href="contact.html">Contact</a>
+                </li>
+                <li>
+                    <a href="about.html">About</a>
+                </li>
+                <li>
+                    <a href="#" class="current">Project</a>
+                </li>
+            </ul>
+        </nav>
+        <button class="hamburger-menu" id="hamburgerMenu" aria-label="navigation" aria-expanded="false"
+            aria-controls="navLinks">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+        <div class="menu-pullout" id="menuPullout" style="display: none;">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+    <!--header ends here-->
+    <!--my section starts here-->
+    <section class="projects">
+        <h1>My Projects</h1>
+        <div class="project-grid">
+            <article class="project-card"><img src="Project.jpeg" alt="Project 1">
+                <div class="project-info">
+                    <div class="project-icon">01</div>
+                    <h3>Project One</h3>
+                    <p>Modern website.</p>
+                    <a href="https://zedcorp.netlify.app" target="_blank" rel="noopener noreferrer"
+                        class="project-link">Learn More →</a>
+                </div>
+            </article>
+            <article class="project-card"><img src="Project 2.jpeg" alt="Project 2">
+                <div class="project-info">
+                    <div class="project-icon">02</div>
+                    <h3>Project Two</h3>
+                    <p>Responsive layout.</p>
+                    <a href="index.html" class="project-link">Learn More →</a>
+                </div>
+            </article>
+        </div>
+    </section>
+    <!--my section ends here-->
+    <!--my footer start here-->
+    <footer>
+        <p class="footer">&copy;CUTECH Web Development Department Abakpa Branch</p>
+    </footer>
+    <!--my footer ends here-->
+
+    <script src="script.js"></script>
+</body>
+
+</html>
